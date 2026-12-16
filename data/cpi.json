@@ -1,9 +1,9 @@
 {
  "description": "South African headline CPI index (all urban areas), chain-linked",
  "source": "Stats SA: CPI history PDF (history) and the SARB web API (latest months)",
- "updated": "2026-11-18",
+ "updated": "2026-12-16",
  "first_month": "1921-01",
- "last_month": "2026-10",
+ "last_month": "2026-11",
  "series": {
   "1921-01": 0.5438,
   "1921-02": 0.5319,
@@ -1274,6 +1274,7 @@
   "2026-07": 107.7,
   "2026-08": 107.7,
   "2026-09": 108.1,
-  "2026-10": 108.9
+  "2026-10": 108.9,
+  "2026-11": 109.0
  }
 }
